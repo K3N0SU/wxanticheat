@@ -1,0 +1,10 @@
+behavioral:
+  min-samples: 64
+  analysis-cooldown-millis: 3000
+  sensitivity: 1.0
+  max-severity-per-analysis: 0.6
+
+model:
+  log-features: false
+  bias: -3.5
+  weights: {}

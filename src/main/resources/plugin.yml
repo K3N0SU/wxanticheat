@@ -1,0 +1,36 @@
+name: WXAnticheat
+
+version: '${version}'
+
+main: io.github.k3n0su.wxanticheat.WXAnticheat
+
+api-version: '1.21'
+
+author: K3N0SU
+
+website: https://github.com/K3N0SU/wxanticheat
+
+description: Behavioral anticheat for combat, movement and automation cheats.
+
+load: STARTUP
+
+folia-supported: false
+
+commands:
+  wx:
+    description: WXAnticheat administration and review commands.
+    usage: /wx <alerts|verbose|profile|replay|check|reload|debug>
+    aliases: [wxac, anticheat]
+
+permissions:
+  wxac.admin:
+    description: Full administrative access to WXAnticheat.
+    default: op
+    children:
+      wxac.alerts: true
+  wxac.alerts:
+    description: Receive staff violation alerts.
+    default: op
+  wxac.bypass:
+    description: Exempt from all anticheat analysis.
+    default: false

@@ -1,0 +1,5 @@
+prefix: "&8[&cWX&8] &r"
+
+messages:
+  no-permission: "&cYou do not have permission."
+  reloaded: "&aConfiguration reloaded."

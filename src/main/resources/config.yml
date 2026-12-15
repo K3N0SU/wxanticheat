@@ -1,0 +1,47 @@
+debug: false
+
+prevention:
+  cancel-fly: true
+
+enforcement:
+  enabled: false
+  punish-at-confidence: 99.0
+  require-correlation: true
+  commands:
+    - "kick %player% Suspicious activity detected (confidence %confidence%%). Contact staff."
+  punish-once: true
+  broadcast: true
+  broadcast-message: "&8[&cWX&8] &f%player% &7was punished &8(&econfidence %confidence%%&8)."
+
+performance:
+  worker-threads: 0
+
+confidence:
+  decay:
+    combat: 1.5
+    movement: 1.5
+    behavioral: 0.75
+  correlation:
+    min-distinct-systems: 3
+    min-distinct-categories: 2
+    min-sustain-millis: 120000
+  tiers:
+    alert: 50.0
+    strong: 75.0
+    high: 90.0
+    extreme: 99.0
+  alert-tier: ALERT
+  evidence-tier: STRONG
+
+alerts:
+  throttle-millis: 1500
+
+exemptions:
+  join-grace-millis: 5000
+  teleport-grace-millis: 2000
+  velocity-grace-millis: 1500
+  world-change-grace-millis: 4000
+  exempt-creative: true
+  exempt-spectator: true
+  exempt-op: true
+  exempt-flying: true
